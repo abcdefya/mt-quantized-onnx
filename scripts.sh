@@ -12,7 +12,7 @@ set -euo pipefail
 
 # --- Configuration -----------------------------------------------------------
 # TODO: Update REPO and MODEL_TAG after you publish the GitHub Release
-REPO="repo url"
+REPO="abcdefya/mt-quantized-onnx"
 MODEL_TAG="${MODEL_TAG:-v1.0-models}"
 BASE_URL="https://github.com/${REPO}/releases/download/${MODEL_TAG}"
 
